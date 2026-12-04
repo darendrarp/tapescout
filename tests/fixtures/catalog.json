@@ -1,0 +1,248 @@
+{
+  "chainId": 196,
+  "block": "77583837",
+  "factory": {
+    "address": "0x1f09daefa827f02cbb40967cc91b259763760761",
+    "cpuCount": "481",
+    "deployFee": "10000000",
+    "protocolFee": "1000000",
+    "isSealed": false,
+    "owner": "0xb3d85b42a045c1a88d800cad0f55d2566a4d3138"
+  },
+  "market": {
+    "address": "0xd89f358c48a7B632c9845af2a02A32eB90DD75DB",
+    "nextListingId": "4",
+    "feeBps": "100",
+    "isSealed": false
+  },
+  "processors": [
+    {
+      "index": 0,
+      "address": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+      "name": "OnlyTestXLayer",
+      "symbol": "OnlyTestXLayer",
+      "circuits": "106",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0xbe0eee424c49d44592e4d498740f5b031ef8e26d",
+        "minted": "100000",
+        "supplyCap": "100000",
+        "mintPrice": "0",
+        "creator": "0x571d447f4f24688ec35ccf07f1d6993655f6af15"
+      }
+    },
+    {
+      "index": 1,
+      "address": "0x0565ea48ca41ae559d8d491dbb0a9ec945db551b",
+      "name": "My4004",
+      "symbol": "CPU",
+      "circuits": "100",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x3246190603a426ad4f3ca91da28c4ba4681e26be",
+        "minted": "100000",
+        "supplyCap": "100000",
+        "mintPrice": "660000000000000",
+        "creator": "0x7f9912aaf894017116f35edb5f0c21d5fffdf726"
+      }
+    },
+    {
+      "index": 2,
+      "address": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+      "name": "Xehemoth",
+      "symbol": "Xehemoth",
+      "circuits": "27",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0xe9a171b6cb5bce21a9e433a255533d33d82e977f",
+        "minted": "183",
+        "supplyCap": "100000",
+        "mintPrice": "10000000000000000",
+        "creator": "0x5e9be88d213c505913fb3110916363d93eb00047"
+      }
+    },
+    {
+      "index": 40,
+      "address": "0xd5bc8e63950aa26f0a633d1d9851a20feacac5bb",
+      "name": "Keccak-256 IP Core",
+      "symbol": "KECCAK",
+      "circuits": "11",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x3be13b827ed797def73fdac9980b00ce451005f8",
+        "minted": "3432",
+        "supplyCap": "100000",
+        "mintPrice": "660000000000000",
+        "creator": "0x983317279a43e19a9000950e1db64ab1ab4a959e"
+      }
+    },
+    {
+      "index": 80,
+      "address": "0xf044d395c91e77459e6b2155015e14f0dd9b349f",
+      "name": "BEM OTC",
+      "symbol": "OTC",
+      "circuits": "109",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0xe092b516fa13d12a4915c40aa1b27e91c2f990a4",
+        "minted": "25996",
+        "supplyCap": "100000",
+        "mintPrice": "660000000000000",
+        "creator": "0x983317279a43e19a9000950e1db64ab1ab4a959e"
+      }
+    },
+    {
+      "index": 120,
+      "address": "0xf145a68f04f9e96dd19d64a0fdb7e40f72813d25",
+      "name": "TapeGPU",
+      "symbol": "TGPU",
+      "circuits": "9",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x84fb563fead705d2d22b4167c6a60f08d3e1044b",
+        "minted": "3327",
+        "supplyCap": "100000",
+        "mintPrice": "660000000000000",
+        "creator": "0x983317279a43e19a9000950e1db64ab1ab4a959e"
+      }
+    },
+    {
+      "index": 160,
+      "address": "0x42d3b4385d5afe3270389b3d98ba6aeaf5a55e43",
+      "name": "套刻 OVERLAY",
+      "symbol": "CPU",
+      "circuits": "0",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x633f4d84e815ade95bfb157d17ba7ca41b11a5a4",
+        "minted": "1001",
+        "supplyCap": "100000",
+        "mintPrice": "66000000000000",
+        "creator": "0x06aed52869613dc50d441cdc7cb6ccdc72666777"
+      }
+    },
+    {
+      "index": 200,
+      "address": "0x0acc3da75628c3fd35ac775e98def71b0ea4268d",
+      "name": "TapeOut Node",
+      "symbol": "TAPEOUTN",
+      "circuits": "5",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0xb8404171064f6d4c42d499233a690ef2215e2550",
+        "minted": "4007",
+        "supplyCap": "1000000",
+        "mintPrice": "66000000000000",
+        "creator": "0x983317279a43e19a9000950e1db64ab1ab4a959e"
+      }
+    },
+    {
+      "index": 240,
+      "address": "0x8b7d39e8308d02e1310f8cfc95f835df86b0f808",
+      "name": "X",
+      "symbol": "X",
+      "circuits": "0",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x1f5fa990aa0f2d5240f3e2a42bd2cf8273ff381c",
+        "minted": "10000000",
+        "supplyCap": "10000000",
+        "mintPrice": "0",
+        "creator": "0x69700a3b61122a39e9c8a5cae3caeaf47d60b21f"
+      }
+    },
+    {
+      "index": 280,
+      "address": "0x95aaacaa8aaecf6d215706d3e7fff255a35c59ed",
+      "name": "GateX",
+      "symbol": "GTX",
+      "circuits": "5",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x62f8409177a511b71ea888beef47b894be1221cb",
+        "minted": "477",
+        "supplyCap": "1000000",
+        "mintPrice": "1000000000000",
+        "creator": "0x9fa5db29dfc46e9bfdde271e44364d4ba64244c4"
+      }
+    },
+    {
+      "index": 320,
+      "address": "0x684a7c64e3f6e03a24f1acef43e4d898070b4a85",
+      "name": "FAB",
+      "symbol": "CPU",
+      "circuits": "0",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x3053b9899bad012194f0465e4595c7030cf027f8",
+        "minted": "1",
+        "supplyCap": "1000000",
+        "mintPrice": "660000000000000",
+        "creator": "0x3882b18c6630ae20523a22ddf4f3ff3758d3e2ff"
+      }
+    },
+    {
+      "index": 360,
+      "address": "0xacc6eaa49dfd7afe1c60ee62082fdf922e1be08f",
+      "name": "龙芯",
+      "symbol": "龙芯",
+      "circuits": "0",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x2c781452a6173fd085fa2d1aa202a5a3186bce56",
+        "minted": "0",
+        "supplyCap": "1000000",
+        "mintPrice": "660000000000000",
+        "creator": "0x1d2db209519c540d57314b1692538eebc1b26713"
+      }
+    },
+    {
+      "index": 400,
+      "address": "0xf9bbdc7f678eb3a49d338ffacdaad9339de50a0f",
+      "name": "GAME-400",
+      "symbol": "GAME",
+      "circuits": "11",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x41bf9bd595c71fab991850181fb605300d30971d",
+        "minted": "2000000",
+        "supplyCap": "2000000",
+        "mintPrice": "0",
+        "creator": "0xaad639cb7ac079bdc701883455f30bc8c239210b"
+      }
+    },
+    {
+      "index": 440,
+      "address": "0x523db7bacd35a6efc384367d66aec1cba07a4a05",
+      "name": "Atropyle",
+      "symbol": "ATRO",
+      "circuits": "4",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0x9d3cf72bf9d080689bf97d54ff00758a7597caac",
+        "minted": "159",
+        "supplyCap": "10000",
+        "mintPrice": "0",
+        "creator": "0xc0a61674fa1caad04500073ea94ec9006d7a2375"
+      }
+    },
+    {
+      "index": 480,
+      "address": "0x751de312a6b3731e4faecda8a2d631c91a6673fd",
+      "name": "Leash Policy",
+      "symbol": "LSHP",
+      "circuits": "1",
+      "tapeoutFee": "1300000000000000",
+      "transistor": {
+        "address": "0xa9bb3d889f03f11edba5a0bf26b91e9660032ae1",
+        "minted": "15",
+        "supplyCap": "10000",
+        "mintPrice": "0",
+        "creator": "0x2f826606569e1aad7c80cc844526e089f7313e8f"
+      }
+    }
+  ],
+  "sampledProcessors": 15,
+  "totalProcessors": 481,
+  "snapshotHash": "0x64eb61e29e9537800df56d49025b9c469caae971039ca81e432b279ad8410d38"
+}

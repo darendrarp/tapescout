@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TapeScout — TapeOut Circuit Scout on X Layer</title>
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#0b1020;color:#e8ecf8}
+ header{padding:20px 24px;border-bottom:1px solid #26305a}
+ h1{margin:0;font-size:22px} .sub{color:#9fb0d8;font-size:13px;margin-top:4px}
+ main{padding:20px 24px;display:grid;gap:20px;max-width:1100px;margin:auto}
+ section{background:#121a33;border:1px solid #26305a;border-radius:10px;padding:16px}
+ table{width:100%;border-collapse:collapse;font-size:13px}
+ th,td{padding:6px 8px;border-bottom:1px solid #26305a;text-align:left;word-break:break-all}
+ th{color:#9fb0d8} .mono{font-family:ui-monospace,monospace}
+ select,input,button{background:#0b1020;color:#e8ecf8;border:1px solid #3a4a86;border-radius:6px;padding:7px 10px}
+ button{cursor:pointer;background:#2b4bd8;border-color:#2b4bd8}
+ .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+ pre{background:#0b1020;padding:10px;border-radius:8px;overflow:auto;font-size:12px}
+ .badge{display:inline-block;padding:2px 8px;border-radius:99px;background:#1d2c5e;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+ <h1>TapeScout</h1>
+ <div class="sub">Live TapeOut circuit catalog, tape-out cost quotes and design simulator — X Layer mainnet (chain 196). Read-only; no wallet needed.</div>
+ <div class="sub" id="meta">Loading live catalog…</div>
+</header>
+<main>
+ <section><h2>Processor catalog (live)</h2>
+  <table><thead><tr><th>#</th><th>Processor</th><th>Name</th><th>Circuits</th><th>Tape-out fee (wei)</th><th>Transistors minted / cap</th><th>Mint price (raw)</th></tr></thead>
+  <tbody id="catalog"></tbody></table>
+  <div class="sub" id="snapshot"></div>
+ </section>
+ <section><h2>Tape-out cost quote</h2>
+  <div class="row">
+   <label>Design <select id="preset"></select></label>
+   <label>Transistors <input id="transistors" type="number" value="36" min="1"></label>
+   <label>Processor # <input id="proc" type="number" value="0" min="0"></label>
+   <label><input id="newproc" type="checkbox"> new processor (adds deploy + protocol fees)</label>
+   <button id="quoteBtn">Quote</button>
+  </div>
+  <pre id="quoteOut">Pick a design and quote its tape-out cost from live protocol parameters.</pre>
+ </section>
+ <section><h2>Design simulator</h2>
+  <div class="row">
+   <label>a <input id="inA" type="number" value="9"></label>
+   <label>b <input id="inB" type="number" value="7"></label>
+   <label>digit <input id="inD" type="number" value="8" min="0" max="9"></label>
+   <button id="simBtn">Simulate</button>
+  </div>
+  <pre id="simOut"></pre>
+ </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+async function load(){
+ const c=await (await fetch('/api/catalog')).json();
+ $('meta').textContent=`Block ${c.block} · ${c.totalProcessors} processors registered · market listings ${c.market.nextListingId} · market fee ${c.market.feeBps} bps`;
+ $('snapshot').innerHTML=`Catalog snapshot hash <span class="mono">${c.snapshotHash}</span> <span class="badge">anchor-ready</span>`;
+ $('catalog').innerHTML=c.processors.map(p=>`<tr><td>${p.index}</td><td class="mono">${p.address}</td><td>${p.name??''}</td><td>${p.circuits??''}</td><td>${p.tapeoutFee??''}</td><td>${p.transistor?`${p.transistor.minted} / ${p.transistor.supplyCap}`:''}</td><td>${p.transistor?.mintPrice??''}</td></tr>`).join('');
+ const presets=await (await fetch('/api/presets')).json();
+ $('preset').innerHTML=presets.map(p=>`<option value="${p.id}" data-t="${p.transistors}">${p.name} (${p.transistors}T)</option>`).join('');
+ $('preset').onchange=e=>{$('transistors').value=e.target.selectedOptions[0].dataset.t;};
+}
+$('quoteBtn').onclick=async()=>{
+ const q=new URLSearchParams({transistors:$('transistors').value,processor:$('proc').value,newProcessor:$('newproc').checked?'1':'0'});
+ $('quoteOut').textContent=JSON.stringify(await (await fetch('/api/quote?'+q)).json(),null,2);
+};
+$('simBtn').onclick=async()=>{
+ const preset=$('preset').value;
+ const q=new URLSearchParams({preset,a:$('inA').value,b:$('inB').value,digit:$('inD').value,cin:0});
+ $('simOut').textContent=JSON.stringify(await (await fetch('/api/simulate?'+q)).json(),null,2);
+};
+load();
+</script>
+</body></html>
