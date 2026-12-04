@@ -1,0 +1,1 @@
+Finally, proof. Every catalog view is hashed with SHA-256, and that hash is anchored on X Layer through our SnapshotAnchor contract. This panel calls verify on-chain, live: found — true; source block 77,600,029; 481 processors. So any quote or listing decision can be checked against the exact chain state it was made from. Trust the chain, not the server.

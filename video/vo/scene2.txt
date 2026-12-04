@@ -1,0 +1,1 @@
+This is the live catalog. TapeScout reads the TapeOut factory and market on X Layer mainnet at one pinned block: 481 processors registered, market listings, fees — and a per-processor table with circuit counts, tape-out fees, transistor supply and creators. No wallet, no stale screenshots — every number comes from the chain when the page loads.

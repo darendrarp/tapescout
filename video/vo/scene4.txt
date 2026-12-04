@@ -1,0 +1,1 @@
+Before paying to manufacture, verify the design. TapeScout simulates real NAND gate-level logic. Nine plus seven on the 4-bit adder: sum zero, carry one — sixteen, exactly as the hardware would behave. Half adders, full adders, seven-segment decoders — every preset runs through the same gates TapeOut will build.

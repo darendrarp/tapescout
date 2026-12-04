@@ -26,5 +26,8 @@ Free catalog, quotes and simulator. Paid tier: watchlist alerts (new processors,
 - Own contract: SnapshotAnchor on X Layer testnet (1952) at `0xdfd1ba6dd1d9e20f5ea5fbe1ca5c34d07a052e55` (deploy tx `0x5c03951fc8f3cef998c7766f686aa88277d41facf2bd2d577f74e1d52e66f037`, block 47910953). First anchor: snapshot `0x48b45ee3ae84bf941b2bb351e48fbf06b30aacaa9775bd5cd905a6868cbe74da` of X Layer mainnet block 77600029 (481 processors), anchor tx `0xcb8f7b80c7d2660fd12b2a97a87ea3eaa86bc429ab6fbf130ced3c80e15fadac` (block 47910973); `verify()` returns found=true for that hash.
 - Access link: https://darendrarp.github.io/tapescout/ (static browser-side demo — reads X Layer mainnet + testnet RPCs directly, no wallet needed). Repository: https://github.com/darendrarp/tapescout
 
+## Demo video
+https://youtu.be/wxArHohuTJU (2:31, uploaded 4 Dec 2026)
+
 ## Demo video script (≤3 min)
 0:00 Problem: pricing a tape-out today means reading raw contracts. 0:20 Live catalog at a pinned block (481 processors). 0:50 Quote a 4-bit adder (36T) from live parameters. 1:20 Simulate 9+7 in the gate-level simulator. 1:50 Snapshot hash + on-chain anchor verification. 2:20 Users, revenue model, roadmap (alerts API, DeWEB hosting).

@@ -1,0 +1,1 @@
+TapeOut turns digital logic into on-chain assets on X Layer — circuits, processors, Proof-of-Design mining. But pricing a tape-out today means reading raw contracts. Which processors exist? What does a 36-transistor design cost right now? Is the transistor supply already exhausted? TapeScout answers all of that, live.
