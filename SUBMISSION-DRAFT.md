@@ -23,7 +23,7 @@ Free catalog, quotes and simulator. Paid tier: watchlist alerts (new processors,
 
 ## TapeOut / X Layer usage
 - Reads TapeOut factory `0x1f09daefa827f02cbb40967cc91b259763760761` and market `0xd89f358c48a7B632c9845af2a02A32eB90DD75DB` on X Layer mainnet, plus per-processor ERC-721 circuit registries (e.g. processor #0 `0x839bdd6fa7a66416a609a735e11de5411b98574e`) and their transistor tokens.
-- Own contract: SnapshotAnchor on X Layer testnet (1952) — address + anchor tx: [FILL AFTER DEPLOY].
+- Own contract: SnapshotAnchor on X Layer testnet (1952) at `0xdfd1ba6dd1d9e20f5ea5fbe1ca5c34d07a052e55` (deploy tx `0x5c03951fc8f3cef998c7766f686aa88277d41facf2bd2d577f74e1d52e66f037`, block 47910953). First anchor: snapshot `0x48b45ee3ae84bf941b2bb351e48fbf06b30aacaa9775bd5cd905a6868cbe74da` of X Layer mainnet block 77600029 (481 processors), anchor tx `0xcb8f7b80c7d2660fd12b2a97a87ea3eaa86bc429ab6fbf130ced3c80e15fadac` (block 47910973); `verify()` returns found=true for that hash.
 - Access link: [FILL: deployed app URL]. Repository: [FILL: GitHub URL].
 
 ## Demo video script (≤3 min)
